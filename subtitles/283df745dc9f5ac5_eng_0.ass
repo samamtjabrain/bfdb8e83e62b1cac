@@ -1,0 +1,320 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 768
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:43.88,0:00:46.48,Default,,0,0,0,,Everybody knows that there are\Nthree
+Dialogue: 0,0:00:46.60,0:00:49.20,Default,,0,0,0,,elemental pure flavours\Nof ice cream.
+Dialogue: 0,0:00:49.72,0:00:52.16,Default,,0,0,0,,Smooth, creamy vanilla,
+Dialogue: 0,0:00:52.44,0:00:54.40,Default,,0,0,0,,rich decadent chocolate,
+Dialogue: 0,0:00:54.76,0:00:57.44,Default,,0,0,0,,and sweet, sweet strawberry.
+Dialogue: 0,0:00:57.88,0:01:02.00,Default,,0,0,0,,But, a long time ago,\Nthere was a fourth flavour,
+Dialogue: 0,0:01:02.12,0:01:04.92,Default,,0,0,0,,and it was said to be better\Nthan the other three combined.
+Dialogue: 0,0:01:05.60,0:01:07.36,Default,,0,0,0,,When the sacred sect\Nof dessert monks
+Dialogue: 0,0:01:07.48,0:01:09.40,Default,,0,0,0,,created this mystical\Nfourth flavour,
+Dialogue: 0,0:01:09.80,0:01:12.60,Default,,0,0,0,,they were afraid that everyone\Nwould like it so much,
+Dialogue: 0,0:01:12.88,0:01:14.12,Default,,0,0,0,,that they would eat it all up
+Dialogue: 0,0:01:14.24,0:01:16.32,Default,,0,0,0,,until there wouldn't be\Nany left for them.
+Dialogue: 0,0:01:16.92,0:01:18.52,Default,,0,0,0,,So they locked it away.
+Dialogue: 0,0:01:18.80,0:01:20.72,Default,,0,0,0,,Only the true ice cream lover
+Dialogue: 0,0:01:20.84,0:01:23.48,Default,,0,0,0,,could have so much as a taste\Nof the fourth flavour,
+Dialogue: 0,0:01:23.76,0:01:26.32,Default,,0,0,0,,and then only if\Nthey proved themselves worthy
+Dialogue: 0,0:01:26.44,0:01:30.00,Default,,0,0,0,,by solving the riddle of\Nthe mystical golden scoop.
+Dialogue: 0,0:01:30.12,0:01:33.16,Default,,0,0,0,,No one knows where the monks\Nlocked away the fourth flavour.
+Dialogue: 0,0:01:33.40,0:01:35.44,Default,,0,0,0,,And few still believe it exists,
+Dialogue: 0,0:01:35.92,0:01:38.88,Default,,0,0,0,,so the golden scoop remains,
+Dialogue: 0,0:01:39.00,0:01:40.20,Default,,0,0,0,,waiting for the one
+Dialogue: 0,0:01:40.32,0:01:43.36,Default,,0,0,0,,with the sweet knowledge\Nof frosty goodness
+Dialogue: 0,0:01:43.48,0:01:47.04,Default,,0,0,0,,to claim the fourth flavour\Nas their own.
+Dialogue: 0,0:01:48.16,0:01:50.00,Default,,0,0,0,,Let's go to the gift shop!
+Dialogue: 0,0:01:52.44,0:01:53.72,Default,,0,0,0,,That's a shame.
+Dialogue: 0,0:01:55.96,0:01:58.40,Default,,0,0,0,,Poor, deluded girl.
+Dialogue: 0,0:02:00.24,0:02:03.76,Default,,0,0,0,,There's no such thing\Nas a mystical fourth flavour.
+Dialogue: 0,0:02:04.00,0:02:06.24,Default,,0,0,0,,What do you fools\Nknow about ice cream?
+Dialogue: 0,0:02:06.36,0:02:08.24,Default,,0,0,0,,Just look at yourselves,
+Dialogue: 0,0:02:08.40,0:02:11.20,Default,,0,0,0,,putting sprinkles on your ice cream!
+Dialogue: 0,0:02:12.36,0:02:16.12,Default,,0,0,0,,And we thought Numbuh 4\Nwas the dumb one.
+Dialogue: 0,0:02:18.24,0:02:19.84,Default,,0,0,0,,Laugh all you want.
+Dialogue: 0,0:02:20.00,0:02:22.52,Default,,0,0,0,,I know the fourth flavour\Nis out there.
+Dialogue: 0,0:02:22.64,0:02:25.68,Default,,0,0,0,,And someday, I'm gonna taste it.
+Dialogue: 0,0:02:26.00,0:02:27.08,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:02:53.44,0:02:54.52,Default,,0,0,0,,Huh?
+Dialogue: 0,0:02:55.12,0:02:57.44,Default,,0,0,0,,Ohh, Numbuh 5 is outta here!
+Dialogue: 0,0:03:10.32,0:03:12.08,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:03:12.84,0:03:14.44,Default,,0,0,0,,Boy, watch it!
+Dialogue: 0,0:03:20.48,0:03:25.32,Default,,0,0,0,,You guys found the lost temple\Nof the fourth flavour.
+Dialogue: 0,0:03:25.48,0:03:27.20,Default,,0,0,0,,Keep moving, kid!
+Dialogue: 0,0:03:38.24,0:03:41.36,Default,,0,0,0,,- Ohhh, nasty!\N- Go on!
+Dialogue: 0,0:03:43.96,0:03:45.48,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:03:47.08,0:03:49.88,Default,,0,0,0,,Uh, French raspberry vanilla?
+Dialogue: 0,0:03:50.96,0:03:52.64,Default,,0,0,0,,Bubble gum ripple? Ah, no, no.
+Dialogue: 0,0:03:52.88,0:03:54.08,Default,,0,0,0,,Boysenberry? No, no.
+Dialogue: 0,0:03:54.20,0:03:55.12,Default,,0,0,0,,Tutti-frutti?
+Dialogue: 0,0:03:55.68,0:04:00.64,Default,,0,0,0,,Is the flavour of the day\Nvanilla minty ripple?
+Dialogue: 0,0:04:14.12,0:04:15.12,Default,,0,0,0,,Next!
+Dialogue: 0,0:04:15.36,0:04:17.92,Default,,0,0,0,,Ah, Numbuh 5,
+Dialogue: 0,0:04:18.04,0:04:20.44,Default,,0,0,0,,so glad you could join us.
+Dialogue: 0,0:04:20.60,0:04:23.76,Default,,0,0,0,,I thought you creeps didn't\Nbelieve in the fourth flavour!
+Dialogue: 0,0:04:23.88,0:04:26.28,Default,,0,0,0,,Oh, we believe all right.
+Dialogue: 0,0:04:26.48,0:04:29.04,Default,,0,0,0,,We believe that you're\Ngoing to help us
+Dialogue: 0,0:04:29.16,0:04:32.28,Default,,0,0,0,,be the first children\Nto taste the fourth flavour.
+Dialogue: 0,0:04:32.40,0:04:34.00,Default,,0,0,0,,Help you? Ha!
+Dialogue: 0,0:04:34.12,0:04:36.16,Default,,0,0,0,,Think about it, Abigail.
+Dialogue: 0,0:04:36.28,0:04:38.08,Default,,0,0,0,,We have the golden scoop,
+Dialogue: 0,0:04:38.24,0:04:40.40,Default,,0,0,0,,and you have the expertise.
+Dialogue: 0,0:04:40.80,0:04:43.80,Default,,0,0,0,,The only way for anyone\Nto taste the fourth flavour
+Dialogue: 0,0:04:43.92,0:04:47.04,Default,,0,0,0,,is if we work together.
+Dialogue: 0,0:04:47.48,0:04:49.60,Default,,0,0,0,,Why should I trust you fools?
+Dialogue: 0,0:04:49.72,0:04:51.68,Default,,0,0,0,,Because if you don't,
+Dialogue: 0,0:04:51.80,0:04:56.04,Default,,0,0,0,,you may never fulfill\Nyour lifelong dream.
+Dialogue: 0,0:04:58.24,0:05:00.44,Default,,0,0,0,,Oh, all right.
+Dialogue: 0,0:05:00.64,0:05:03.52,Default,,0,0,0,,But Numbuh 5\Nstill doesn't trust you.
+Dialogue: 0,0:05:11.56,0:05:14.56,Default,,0,0,0,,The flavour of the day is...
+Dialogue: 0,0:05:16.00,0:05:19.04,Default,,0,0,0,,The flavour of the day is...
+Dialogue: 0,0:05:19.32,0:05:20.32,Default,,0,0,0,,Sundae!
+Dialogue: 0,0:05:21.52,0:05:22.92,Default,,0,0,0,,Sundae?!
+Dialogue: 0,0:05:23.04,0:05:24.68,Default,,0,0,0,,Oh, for the love of...
+Dialogue: 0,0:05:24.80,0:05:27.44,Default,,0,0,0,,That is the stupidest thing\NI have ever...
+Dialogue: 0,0:05:30.44,0:05:32.32,Default,,0,0,0,,So long, suckers!
+Dialogue: 0,0:05:32.44,0:05:33.84,Default,,0,0,0,,Get her!
+Dialogue: 0,0:05:34.12,0:05:35.48,Default,,0,0,0,,There she goes!
+Dialogue: 0,0:05:54.04,0:05:55.48,Default,,0,0,0,,Holy mackerel!
+Dialogue: 0,0:05:55.60,0:05:57.72,Default,,0,0,0,,- Wow!\N- Just wow!
+Dialogue: 0,0:05:57.88,0:05:59.40,Default,,0,0,0,,Don't just stand there,
+Dialogue: 0,0:05:59.52,0:06:00.80,Default,,0,0,0,,start eating.
+Dialogue: 0,0:06:07.92,0:06:09.80,Default,,0,0,0,,Poison ice cream!
+Dialogue: 0,0:06:10.32,0:06:12.04,Default,,0,0,0,,Noooo!
+Dialogue: 0,0:06:12.72,0:06:15.68,Default,,0,0,0,,Wicked ice cream headache, man!
+Dialogue: 0,0:06:20.92,0:06:22.28,Default,,0,0,0,,Wow!
+Dialogue: 0,0:06:26.04,0:06:29.80,Default,,0,0,0,,Only with the scoop of gold\Nand taste buds pure
+Dialogue: 0,0:06:29.92,0:06:32.72,Default,,0,0,0,,shall you find the cave of cold
+Dialogue: 0,0:06:32.84,0:06:35.64,Default,,0,0,0,,and taste the flavour's\Nsweet allure.
+Dialogue: 0,0:06:59.80,0:07:01.12,Default,,0,0,0,,Cool!
+Dialogue: 0,0:07:05.68,0:07:08.88,Default,,0,0,0,,The fourth flavour.
+Dialogue: 0,0:07:12.32,0:07:16.64,Default,,0,0,0,,I've been waiting my whole life\Nto find you.
+Dialogue: 0,0:07:20.48,0:07:21.52,Default,,0,0,0,,That's the fourth...
+Dialogue: 0,0:07:21.64,0:07:23.32,Default,,0,0,0,,Well, well.
+Dialogue: 0,0:07:23.48,0:07:25.72,Default,,0,0,0,,Thank you so much for finding
+Dialogue: 0,0:07:25.80,0:07:28.68,Default,,0,0,0,,the fourth flavour for us, Abigail.
+Dialogue: 0,0:07:28.80,0:07:31.68,Default,,0,0,0,,We'll take it from here.
+Dialogue: 0,0:07:34.20,0:07:36.56,Default,,0,0,0,,No! You can't!
+Dialogue: 0,0:07:36.68,0:07:40.16,Default,,0,0,0,,I won't let you\Ntake the fourth flavour!
+Dialogue: 0,0:07:40.48,0:07:43.08,Default,,0,0,0,,And I suppose you won't let us
+Dialogue: 0,0:07:43.20,0:07:45.60,Default,,0,0,0,,be the first\Nto taste the fourth flavour
+Dialogue: 0,0:07:45.72,0:07:48.28,Default,,0,0,0,,before we hand it over to the adults
+Dialogue: 0,0:07:48.40,0:07:52.00,Default,,0,0,0,,for their exclusive enjoyment.
+Dialogue: 0,0:07:52.28,0:07:53.56,Default,,0,0,0,,No.
+Dialogue: 0,0:07:58.44,0:08:01.64,Default,,0,0,0,,Ohh, we almost forgot.
+Dialogue: 0,0:08:01.80,0:08:06.64,Default,,0,0,0,,What good is ice cream\Nwithout... jimmies?
+Dialogue: 0,0:08:06.80,0:08:08.44,Default,,0,0,0,,No, don't do that!
+Dialogue: 0,0:08:08.60,0:08:12.36,Default,,0,0,0,,Ahh, can't bear to watch us enjoy
+Dialogue: 0,0:08:12.48,0:08:16.04,Default,,0,0,0,,what you've been waiting\Nyour whole life to taste?
+Dialogue: 0,0:08:16.16,0:08:18.56,Default,,0,0,0,,No, it's not that. It's...
+Dialogue: 0,0:08:24.04,0:08:25.20,Default,,0,0,0,,What?
+Dialogue: 0,0:08:39.44,0:08:41.44,Default,,0,0,0,,No, come back.
+Dialogue: 0,0:08:41.56,0:08:42.60,Default,,0,0,0,,Wait.
+Dialogue: 0,0:08:43.16,0:08:45.84,Default,,0,0,0,,You! You tricked us.
+Dialogue: 0,0:08:45.96,0:08:47.88,Default,,0,0,0,,I tried to warn you!
+Dialogue: 0,0:08:48.24,0:08:52.00,Default,,0,0,0,,You're not supposed to put\Nanything on good ice cream,
+Dialogue: 0,0:08:52.12,0:08:54.36,Default,,0,0,0,,and they're called "sprinkles,"
+Dialogue: 0,0:08:54.48,0:08:56.64,Default,,0,0,0,,not "jimmies," you fools!
+Dialogue: 0,0:08:57.56,0:08:59.68,Default,,0,0,0,,Keep your stupid ice cream rules!
+Dialogue: 0,0:08:59.80,0:09:01.36,Default,,0,0,0,,We're getting out of here!
+Dialogue: 0,0:09:14.28,0:09:18.76,Default,,0,0,0,,This could be the only chance\Nyou ever get, Numbuh 5.
+Dialogue: 0,0:09:39.00,0:09:41.88,Default,,0,0,0,,Almost there!
+Dialogue: 0,0:09:46.88,0:09:49.04,Default,,0,0,0,,Almost...
+Dialogue: 0,0:09:49.16,0:09:51.00,Default,,0,0,0,,The-e-e-e-re!
+Dialogue: 0,0:10:12.88,0:10:15.84,Default,,0,0,0,,Maybe Numbuh 5's taste buds
+Dialogue: 0,0:10:15.92,0:10:18.20,Default,,0,0,0,,just weren't pure enough.
+Dialogue: 0,0:10:22.16,0:10:24.52,Default,,0,0,0,,The fourth flavour!
+Dialogue: 0,0:10:28.60,0:10:30.28,Default,,0,0,0,,Ooooh weee, baby!
+Dialogue: 0,0:10:30.60,0:10:32.52,Default,,0,0,0,,That stuff tastes just like...
+Dialogue: 0,0:10:36.96,0:10:37.76,Default,,0,0,0,,Talk to me.
+Dialogue: 0,0:10:38.92,0:10:40.76,Default,,0,0,0,,Yeah, yeah, yeah, don't worry.
+Dialogue: 0,0:10:41.08,0:10:44.16,Default,,0,0,0,,Numbuh 5 just took a little trip,\Nbut she's cool.
+Dialogue: 0,0:10:44.44,0:10:47.44,Default,,0,0,0,,Hey, can you do me a favour,\NNumbuh 1?
+Dialogue: 0,0:10:47.72,0:10:49.28,Default,,0,0,0,,How fast do you think you could get
+Dialogue: 0,0:10:49.40,0:10:51.44,Default,,0,0,0,,to the mountain\Nof the greatest-ever flavours?
+Dialogue: 0,0:11:13.68,0:11:14.96,Default,,0,0,0,,Carry the 3...
+Dialogue: 0,0:11:15.40,0:11:17.84,Default,,0,0,0,,divided by the square root of 75...
+Dialogue: 0,0:11:18.52,0:11:19.76,Default,,0,0,0,,I've done it!
+Dialogue: 0,0:11:19.96,0:11:20.88,Default,,0,0,0,,I figured out a way
+Dialogue: 0,0:11:20.96,0:11:23.32,Default,,0,0,0,,to give hamsters 100 times\Ntheir natural strength.
+Dialogue: 0,0:11:27.80,0:11:29.04,Default,,0,0,0,,Lucky, my friend...
+Dialogue: 0,0:11:29.24,0:11:30.64,Default,,0,0,0,,you're going to be the first
+Dialogue: 0,0:11:30.76,0:11:33.28,Default,,0,0,0,,of a glorious new breed\Nof superhamster!
+Dialogue: 0,0:11:33.40,0:11:35.56,Default,,0,0,0,,Now, don't move.
+Dialogue: 0,0:11:45.52,0:11:47.04,Default,,0,0,0,,Hey, come back here!
+Dialogue: 0,0:11:54.48,0:11:55.88,Default,,0,0,0,,- What's that, gipper?\N- Guys...
+Dialogue: 0,0:11:56.00,0:11:58.24,Default,,0,0,0,,You say, there's enemy planes\Nat 12:00?
+Dialogue: 0,0:11:58.36,0:12:01.08,Default,,0,0,0,,I don't... I don't feel so hot.
+Dialogue: 0,0:12:01.84,0:12:03.60,Default,,0,0,0,,Teen alert! Teen alert!
+Dialogue: 0,0:12:03.72,0:12:04.96,Default,,0,0,0,,Battle stations!
+Dialogue: 0,0:12:05.08,0:12:06.72,Default,,0,0,0,,Whoa, hold on! I'm not...
+Dialogue: 0,0:12:12.48,0:12:14.64,Default,,0,0,0,,Hold it right there, teenzilla!
+Dialogue: 0,0:12:19.72,0:12:22.24,Default,,0,0,0,,Now go kiss a girl or something!
+Dialogue: 0,0:12:29.40,0:12:31.24,Default,,0,0,0,,Too bad Numbuh 2 wasn't here.
+Dialogue: 0,0:12:31.36,0:12:33.16,Default,,0,0,0,,He loves beating up teenagers.
+Dialogue: 0,0:12:33.48,0:12:35.40,Default,,0,0,0,,If he keeps messing\Nwith that hamster project,
+Dialogue: 0,0:12:35.52,0:12:37.12,Default,,0,0,0,,he's gonna miss out on all the fun!
+Dialogue: 0,0:12:42.48,0:12:44.92,Default,,0,0,0,,You idiot!\NWhat are you doing out here?
+Dialogue: 0,0:12:45.72,0:12:47.60,Default,,0,0,0,,Cree...
+Dialogue: 0,0:12:50.64,0:12:53.08,Default,,0,0,0,,All right, talk. Who are you and...
+Dialogue: 0,0:12:54.56,0:12:55.96,Default,,0,0,0,,Where'd you get those...
+Dialogue: 0,0:12:56.28,0:12:57.40,Default,,0,0,0,,dimples?
+Dialogue: 0,0:12:58.24,0:13:00.24,Default,,0,0,0,,Hi, I'm Cree.
+Dialogue: 0,0:13:01.16,0:13:04.60,Default,,0,0,0,,Hi, I'm Ho-- Hi-- Hank.
+Dialogue: 0,0:13:05.08,0:13:06.68,Default,,0,0,0,,I'm Hank.
+Dialogue: 0,0:13:07.00,0:13:08.44,Default,,0,0,0,,That's a nice name.
+Dialogue: 0,0:13:08.80,0:13:09.72,Default,,0,0,0,,What is?
+Dialogue: 0,0:13:09.84,0:13:13.48,Default,,0,0,0,,Oh, yeah, yeah... Hank.\NM-My name is Hank.
+Dialogue: 0,0:13:14.44,0:13:15.32,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:13:15.44,0:13:17.96,Default,,0,0,0,,Hey, what are you doing\Nout here anyway?
+Dialogue: 0,0:13:18.08,0:13:22.00,Default,,0,0,0,,I-I was, uh, on my way\Nto get a burger.
+Dialogue: 0,0:13:22.32,0:13:24.72,Default,,0,0,0,,Um, want to go with me?
+Dialogue: 0,0:13:24.88,0:13:26.72,Default,,0,0,0,,Okay, but, um,
+Dialogue: 0,0:13:27.52,0:13:29.64,Default,,0,0,0,,you have to\Nlet go of my hand first.
+Dialogue: 0,0:13:31.00,0:13:32.12,Default,,0,0,0,,Right.
+Dialogue: 0,0:13:33.72,0:13:35.08,Default,,0,0,0,,I just had to get out of my house.
+Dialogue: 0,0:13:35.20,0:13:36.44,Default,,0,0,0,,I got this stupid little sister
+Dialogue: 0,0:13:36.56,0:13:37.96,Default,,0,0,0,,who's a total pain in the neck.
+Dialogue: 0,0:13:38.24,0:13:40.80,Default,,0,0,0,,Always bugging me\Nand borrowing my CDs and stuff.
+Dialogue: 0,0:13:41.08,0:13:43.12,Default,,0,0,0,,Kids are such brats. I hate them.
+Dialogue: 0,0:13:43.24,0:13:44.72,Default,,0,0,0,,Uh, yeah.
+Dialogue: 0,0:13:44.84,0:13:48.20,Default,,0,0,0,,Why are little kids such a big pain?
+Dialogue: 0,0:13:48.36,0:13:51.04,Default,,0,0,0,,I mean, they're always like,\N"hey, look at me."
+Dialogue: 0,0:13:51.16,0:13:52.80,Default,,0,0,0,,"I'm a little kid."
+Dialogue: 0,0:13:53.24,0:13:55.96,Default,,0,0,0,,For real!\NThey are totally like that!
+Dialogue: 0,0:13:56.08,0:13:57.12,Default,,0,0,0,,Yeah, and then, they're like...
+Dialogue: 0,0:13:57.24,0:14:00.60,Default,,0,0,0,,"I gotta go to the bathroom.\NDoo-doo-doo."
+Dialogue: 0,0:14:02.20,0:14:03.76,Default,,0,0,0,,Yeah, totally.
+Dialogue: 0,0:14:04.16,0:14:05.04,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:14:05.16,0:14:09.04,Default,,0,0,0,,Uh, listen, Cree,\NI got to go to the bathroom.
+Dialogue: 0,0:14:09.48,0:14:11.44,Default,,0,0,0,,I'll be right back, okay?
+Dialogue: 0,0:14:11.56,0:14:13.12,Default,,0,0,0,,Um, okay.
+Dialogue: 0,0:14:13.72,0:14:14.72,Default,,0,0,0,,Hurry back!
+Dialogue: 0,0:14:21.12,0:14:22.80,Default,,0,0,0,,No, gipper. No, boy...
+Dialogue: 0,0:14:23.16,0:14:24.84,Default,,0,0,0,,Hey, Numbuh 2, you missed it!
+Dialogue: 0,0:14:25.36,0:14:27.44,Default,,0,0,0,,We totally whooped\Nsome teenage...
+Dialogue: 0,0:14:29.12,0:14:31.16,Default,,0,0,0,,Stupid hamster project.
+Dialogue: 0,0:14:32.16,0:14:33.44,Default,,0,0,0,,You!
+Dialogue: 0,0:14:33.72,0:14:34.76,Default,,0,0,0,,You!
+Dialogue: 0,0:14:34.88,0:14:36.68,Default,,0,0,0,,What you did
+Dialogue: 0,0:14:36.80,0:14:40.16,Default,,0,0,0,,is the greatest thing\Nthat's ever happened to me!
+Dialogue: 0,0:14:41.28,0:14:42.96,Default,,0,0,0,,I got to be a teenager again.
+Dialogue: 0,0:14:43.08,0:14:45.36,Default,,0,0,0,,So when I say go, give me the juice.
+Dialogue: 0,0:14:46.16,0:14:47.96,Default,,0,0,0,,Okay. Let her rip!
+Dialogue: 0,0:14:49.44,0:14:51.16,Default,,0,0,0,,Here comes Hank!
+Dialogue: 0,0:14:53.72,0:14:56.20,Default,,0,0,0,,Turn it off!
+Dialogue: 0,0:14:58.44,0:14:59.84,Default,,0,0,0,,Why isn't it working?
+Dialogue: 0,0:15:01.40,0:15:02.44,Default,,0,0,0,,That's it!
+Dialogue: 0,0:15:07.12,0:15:09.36,Default,,0,0,0,,Okay! Hit me!
+Dialogue: 0,0:15:10.96,0:15:14.44,Default,,0,0,0,,Yes, it's working!
+Dialogue: 0,0:15:18.76,0:15:21.16,Default,,0,0,0,,Teen alert! Teen alert!
+Dialogue: 0,0:15:26.04,0:15:27.68,Default,,0,0,0,,Beat it, pimple farm!
+Dialogue: 0,0:15:35.76,0:15:36.92,Default,,0,0,0,,Miss me?
+Dialogue: 0,0:15:48.52,0:15:52.24,Default,,0,0,0,,This is the best date\NI've ever been on.
+Dialogue: 0,0:15:52.36,0:15:53.92,Default,,0,0,0,,Me too.
+Dialogue: 0,0:16:00.84,0:16:03.20,Default,,0,0,0,,Uh, look! A rock star!
+Dialogue: 0,0:16:03.32,0:16:04.36,Default,,0,0,0,,Where?
+Dialogue: 0,0:16:08.20,0:16:10.64,Default,,0,0,0,,Teen alert! Teen alert!
+Dialogue: 0,0:16:11.88,0:16:13.52,Default,,0,0,0,,Cool!
+Dialogue: 0,0:16:14.32,0:16:15.92,Default,,0,0,0,,I don't see any rock stars.
+Dialogue: 0,0:16:16.52,0:16:18.80,Default,,0,0,0,,My bad. That's just the waiter.
+Dialogue: 0,0:16:18.92,0:16:20.36,Default,,0,0,0,,Now, where were we?
+Dialogue: 0,0:16:38.76,0:16:39.92,Default,,0,0,0,,Oh, sorry.
+Dialogue: 0,0:16:40.12,0:16:40.96,Default,,0,0,0,,Talk to me.
+Dialogue: 0,0:16:41.08,0:16:44.36,Default,,0,0,0,,Their defence grid is down.\NYou know what to do.
+Dialogue: 0,0:16:45.20,0:16:46.68,Default,,0,0,0,,I'm really sorry, Hank.
+Dialogue: 0,0:16:47.44,0:16:48.56,Default,,0,0,0,,But I got to go.
+Dialogue: 0,0:16:50.04,0:16:51.24,Default,,0,0,0,,But you can't leave yet.
+Dialogue: 0,0:16:51.36,0:16:54.72,Default,,0,0,0,,I mean, I was just about to get\Na kiss... I think.
+Dialogue: 0,0:16:55.92,0:16:57.72,Default,,0,0,0,,Oh, what the heck?
+Dialogue: 0,0:17:01.00,0:17:02.28,Default,,0,0,0,,How was that?
+Dialogue: 0,0:17:02.76,0:17:04.48,Default,,0,0,0,,Ni-i-ce.
+Dialogue: 0,0:17:04.88,0:17:07.76,Default,,0,0,0,,You know,\NI probably shouldn't do this,
+Dialogue: 0,0:17:07.88,0:17:11.52,Default,,0,0,0,,but you do like me, right?
+Dialogue: 0,0:17:11.64,0:17:13.64,Default,,0,0,0,,Ni-i-ce.
+Dialogue: 0,0:17:13.88,0:17:16.52,Default,,0,0,0,,And you hate little kids, right?
+Dialogue: 0,0:17:16.64,0:17:19.08,Default,,0,0,0,,Ni-i-ce.
+Dialogue: 0,0:17:19.28,0:17:21.04,Default,,0,0,0,,Then hop on, Hank.
+Dialogue: 0,0:17:24.60,0:17:25.60,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:17:27.96,0:17:29.40,Default,,0,0,0,,Wow!
+Dialogue: 0,0:17:30.48,0:17:31.92,Default,,0,0,0,,Whoa! Hoo-hoo-hoo!
+Dialogue: 0,0:17:35.04,0:17:36.16,Default,,0,0,0,,This is awesome!
+Dialogue: 0,0:17:38.28,0:17:40.16,Default,,0,0,0,,Bet you can see your house\Nfrom here.
+Dialogue: 0,0:17:40.68,0:17:42.20,Default,,0,0,0,,Oh, this is the coolest thing\NI've ever...
+Dialogue: 0,0:17:42.32,0:17:44.52,Default,,0,0,0,,Ship is now fully armed.
+Dialogue: 0,0:17:44.64,0:17:45.84,Default,,0,0,0,,Armed?
+Dialogue: 0,0:17:47.28,0:17:49.80,Default,,0,0,0,,Hey, w-what's going on?
+Dialogue: 0,0:17:49.92,0:17:51.16,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:17:51.32,0:17:54.12,Default,,0,0,0,,This is where the real fun begins!
+Dialogue: 0,0:17:54.64,0:17:56.40,Default,,0,0,0,,Uh, careful, Cree.
+Dialogue: 0,0:17:56.52,0:17:58.92,Default,,0,0,0,,You don't want\Nto hit that tree... house.
+Dialogue: 0,0:18:01.00,0:18:02.84,Default,,0,0,0,,Go on! Spit it out!
+Dialogue: 0,0:18:02.96,0:18:05.20,Default,,0,0,0,,What did you do with Numbuh 2?
+Dialogue: 0,0:18:11.60,0:18:14.32,Default,,0,0,0,,Just got to take care\Nof these K.N. Dorks!
+Dialogue: 0,0:18:14.44,0:18:17.20,Default,,0,0,0,,And then we can get down\Nto some real kissing.
+Dialogue: 0,0:18:17.32,0:18:18.68,Default,,0,0,0,,Okay, you brats.
+Dialogue: 0,0:18:18.80,0:18:21.76,Default,,0,0,0,,I'm gonna see to it\Nthat you stop bugging adults
+Dialogue: 0,0:18:21.88,0:18:23.64,Default,,0,0,0,,once and for all!
+Dialogue: 0,0:18:26.28,0:18:27.92,Default,,0,0,0,,Eee! Whaa!
+Dialogue: 0,0:18:31.56,0:18:33.04,Default,,0,0,0,,Hey, what are you doing?
+Dialogue: 0,0:18:33.16,0:18:34.72,Default,,0,0,0,,I'll just be a minute.
+Dialogue: 0,0:18:37.08,0:18:38.36,Default,,0,0,0,,Listen up, you freak!
+Dialogue: 0,0:18:38.48,0:18:40.64,Default,,0,0,0,,You've got till 3! Ow!
+Dialogue: 0,0:18:41.00,0:18:42.80,Default,,0,0,0,,How about until I count to 20?
+Dialogue: 0,0:18:45.16,0:18:47.00,Default,,0,0,0,,This is too easy.
+Dialogue: 0,0:18:47.12,0:18:48.96,Default,,0,0,0,,Ugh! We're getting toasted!
+Dialogue: 0,0:18:49.08,0:18:50.76,Default,,0,0,0,,Where's Numbuh 2?
+Dialogue: 0,0:18:50.92,0:18:53.28,Default,,0,0,0,,Hey, don't worry, little buddy.\NI'll he--
+Dialogue: 0,0:18:57.64,0:18:59.16,Default,,0,0,0,,Kissing. Nice.
+Dialogue: 0,0:18:59.28,0:19:00.88,Default,,0,0,0,,Take that! Aaah!
+Dialogue: 0,0:19:03.68,0:19:05.64,Default,,0,0,0,,Pathetic preteens!
+Dialogue: 0,0:19:06.60,0:19:08.56,Default,,0,0,0,,What's up, sis?
+Dialogue: 0,0:19:11.16,0:19:12.76,Default,,0,0,0,,Little Abby.
+Dialogue: 0,0:19:13.24,0:19:15.64,Default,,0,0,0,,I've already\Ntaken out your bratty friends.
+Dialogue: 0,0:19:15.76,0:19:17.84,Default,,0,0,0,,I'd be scared if I were you.
+Dialogue: 0,0:19:17.96,0:19:20.28,Default,,0,0,0,,Aw, go get yourself a boyfriend!
+Dialogue: 0,0:19:20.48,0:19:23.56,Default,,0,0,0,,I already have one,\Nfor your information.
+Dialogue: 0,0:19:23.68,0:19:26.36,Default,,0,0,0,,And he's cuter than anyone\Nyou'll ever date!
+Dialogue: 0,0:19:30.72,0:19:33.48,Default,,0,0,0,,I know all of your moves,
+Dialogue: 0,0:19:33.60,0:19:36.56,Default,,0,0,0,,because I taught 'em to you!
+Dialogue: 0,0:19:37.44,0:19:40.80,Default,,0,0,0,,Now for some quality time\Nwith my... huh?
+Dialogue: 0,0:19:40.92,0:19:42.08,Default,,0,0,0,,Woah!
+Dialogue: 0,0:19:44.40,0:19:47.00,Default,,0,0,0,,Who dares? Hank?
+Dialogue: 0,0:19:47.16,0:19:49.28,Default,,0,0,0,,Your kisses may be sweet, Cree,
+Dialogue: 0,0:19:49.40,0:19:52.60,Default,,0,0,0,,but attacking my friends\Nmakes me sour.
+Dialogue: 0,0:19:52.84,0:19:55.16,Default,,0,0,0,,"Attacking my friends\Nmakes me sour"?
+Dialogue: 0,0:19:55.56,0:19:57.04,Default,,0,0,0,,Man, that is lame!
+Dialogue: 0,0:19:57.16,0:19:59.00,Default,,0,0,0,,He's your boyfriend.
+Dialogue: 0,0:19:59.32,0:20:02.12,Default,,0,0,0,,You see, Cree, I also have a secret.
+Dialogue: 0,0:20:07.76,0:20:08.68,Default,,0,0,0,,Hi!
+Dialogue: 0,0:20:09.76,0:20:10.88,Default,,0,0,0,,Somebody's turned you
+Dialogue: 0,0:20:11.00,0:20:13.68,Default,,0,0,0,,into that fat slob, Hoagie Gilligan!
+Dialogue: 0,0:20:13.84,0:20:17.20,Default,,0,0,0,,Nah, fool! Hank is Hoagie!
+Dialogue: 0,0:20:17.36,0:20:21.00,Default,,0,0,0,,Oh! But if Hank is Hoagie,\Nthen we...
+Dialogue: 0,0:20:21.12,0:20:22.88,Default,,0,0,0,,But that means that I... with...
+Dialogue: 0,0:20:27.92,0:20:30.60,Default,,0,0,0,,Aw, come on.\NIt wasn't that bad, was it?
+Dialogue: 0,0:20:32.64,0:20:34.60,Default,,0,0,0,,Good work on\Napprehending Cree, guys.
+Dialogue: 0,0:20:34.72,0:20:37.08,Default,,0,0,0,,She won't be any trouble\Nup in the moon base prison.
+Dialogue: 0,0:20:37.44,0:20:38.60,Default,,0,0,0,,See you later, sis!
+Dialogue: 0,0:20:39.28,0:20:40.68,Default,,0,0,0,,Oh, and don't worry.
+Dialogue: 0,0:20:40.88,0:20:43.08,Default,,0,0,0,,I'll make sure to keep your CDs
+Dialogue: 0,0:20:43.20,0:20:46.24,Default,,0,0,0,,and your boyfriend nice and safe.
+Dialogue: 0,0:20:52.12,0:20:53.64,Default,,0,0,0,,Are you crying?
+Dialogue: 0,0:20:53.76,0:20:55.08,Default,,0,0,0,,Of course not. I've...
+Dialogue: 0,0:20:55.20,0:20:57.00,Default,,0,0,0,,I've just got something in my eye.
+Dialogue: 0,0:21:01.92,0:21:04.08,Default,,0,0,0,,This is Cree to mission control.
+Dialogue: 0,0:21:04.20,0:21:07.24,Default,,0,0,0,,They're taking me directly\Nto the moon base.
+Dialogue: 0,0:21:07.44,0:21:09.12,Default,,0,0,0,,Excellent.
+Dialogue: 0,0:21:09.40,0:21:13.08,Default,,0,0,0,,Everything is going\Naccording to plan.
